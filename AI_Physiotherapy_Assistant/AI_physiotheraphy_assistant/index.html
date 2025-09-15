@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Physiotherapy Assistant</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/pose@0.4/pose.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+<div class="dashboard">
+  <h1>AI Physiotherapy Assistant</h1>+ 
+  <div class="controls">
+    <button id="startBtn">Start Exercise</button>
+    <select id="exercise">
+      <option value="armRaise">Arm Raise</option>
+      <option value="bicepCurl">Bicep Curl</option>
+      <option value="squat">Squat</option>
+      <option value="lunge">Lunge</option>
+    </select>
+  </div>
+  <div class="metrics">
+    <div>Right Reps: <span id="repsRight">0</span></div>
+    <div>Left Reps: <span id="repsLeft">0</span></div>
+    <div id="guidance" class="guidance-text">-</div>
+  </div>
+</div>
+
+<div class="container">
+  <video id="video" width="640" height="480" autoplay muted></video>
+  <canvas id="output" width="640" height="480"></canvas>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
